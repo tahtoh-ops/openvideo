@@ -2,7 +2,8 @@ import 'dotenv/config';
 import express from 'express';
 import cors from 'cors';
 import { z } from 'zod';
-import { getProviderStatuses, removeCredential, saveCredential, testProvider, generateText } from './providers.js';
+import { getProviderStatuses, testProvider, generateText } from './providers.js';
+import { removeCredential, saveCredential } from './credential-store.js';
 import { chargeCredits, getCreditBalance } from './credits.js';
 import { makePlanPrompt, parsePlan } from './production.js';
 
